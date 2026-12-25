@@ -1,0 +1,207 @@
+{
+  "runs": [
+    {
+      "run": "R1_Coarse",
+      "file": "mesh_coarse_0p30_0p20.html",
+      "elements": 3478,
+      "nodes": 5789,
+      "desc": "Average fraction 0.300, min fraction 0.200",
+      "mesh": {
+        "avg_frac": "0.3",
+        "min_frac": "0.2",
+        "grading": "1.5",
+        "turn_angle": "60 deg",
+        "curved": "Yes"
+      },
+      "vm_max": 53.3065,
+      "disp_max": 0.0695256,
+      "sf_min": 8.06656,
+      "fix_Mx_Nm": -19.9232,
+      "eq": {
+        "F_res_N": 4.828,
+        "M_res_Nm": 0.486
+      },
+      "reactions": {
+        "PIN_A_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            4.02047,
+            584.107
+          ],
+          "M_local": [
+            0.0,
+            10410.8,
+            -46.7905
+          ]
+        },
+        "PIN_B_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            -2.31313,
+            -142.176
+          ],
+          "M_local": [
+            6.24468,
+            -1215.9199999999998,
+            -36.005700000000004
+          ]
+        },
+        "FIX_DriveEnd_Coupling_Reaction": {
+          "F": [
+            0.0,
+            1.78981,
+            61.3977
+          ],
+          "M_local": [
+            -19923.2,
+            1083.57,
+            -45.201499999999996
+          ]
+        }
+      },
+      "disp_change_pct": null,
+      "vm_change_pct": null
+    },
+    {
+      "run": "R2_Medium",
+      "file": "mesh_medium_0p10_0p05.html",
+      "elements": 4847,
+      "nodes": 7840,
+      "desc": "Average fraction 0.100, min fraction 0.050",
+      "mesh": {
+        "avg_frac": "0.1",
+        "min_frac": "0.05",
+        "grading": "1.5",
+        "turn_angle": "60 deg",
+        "curved": "Yes"
+      },
+      "vm_max": 51.4856,
+      "disp_max": 0.0680446,
+      "sf_min": 8.35185,
+      "fix_Mx_Nm": -19.8918,
+      "eq": {
+        "F_res_N": 1.429,
+        "M_res_Nm": 0.182
+      },
+      "reactions": {
+        "PIN_A_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            0.0,
+            582.588
+          ],
+          "M_local": [
+            -8.290759999999999,
+            10300.3,
+            -73.37150000000001
+          ]
+        },
+        "PIN_B_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            0.0,
+            -142.482
+          ],
+          "M_local": [
+            7.99926,
+            -1197.71,
+            -26.1665
+          ]
+        },
+        "FIX_DriveEnd_Coupling_Reaction": {
+          "F": [
+            0.0,
+            0.0,
+            61.3233
+          ],
+          "M_local": [
+            -19891.8,
+            1085.23,
+            0.0
+          ]
+        }
+      },
+      "disp_change_pct": -2.13,
+      "vm_change_pct": -3.42
+    },
+    {
+      "run": "R3_Fine",
+      "file": "mesh_fine_0p02_0p02.html",
+      "elements": 6055,
+      "nodes": 10045,
+      "desc": "Average fraction 0.020, min fraction 0.020",
+      "mesh": {
+        "avg_frac": "0.02",
+        "min_frac": "0.02",
+        "grading": "1.5",
+        "turn_angle": "60 deg",
+        "curved": "Yes"
+      },
+      "vm_max": 62.4391,
+      "disp_max": 0.0681523,
+      "sf_min": 6.88672,
+      "fix_Mx_Nm": -19.9769,
+      "eq": {
+        "F_res_N": 1.133,
+        "M_res_Nm": 0.056
+      },
+      "reactions": {
+        "PIN_A_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            0.0,
+            586.813
+          ],
+          "M_local": [
+            -8.80683,
+            9481.94,
+            -26.8286
+          ]
+        },
+        "PIN_B_RadialOnly_BearingCentre": {
+          "F": [
+            0.0,
+            0.659854,
+            -156.151
+          ],
+          "M_local": [
+            3.24894,
+            -1079.61,
+            4.83545
+          ]
+        },
+        "FIX_DriveEnd_Coupling_Reaction": {
+          "F": [
+            0.0,
+            0.0,
+            68.4168
+          ],
+          "M_local": [
+            -19976.9,
+            1195.41,
+            0.0
+          ]
+        }
+      },
+      "disp_change_pct": 0.16,
+      "vm_change_pct": 21.27
+    }
+  ],
+  "applied": {
+    "F": [
+      0.0,
+      0.0,
+      -500.0
+    ],
+    "r": [
+      -119.0,
+      0.0,
+      0.0
+    ],
+    "M": [
+      20000.0,
+      0.0,
+      0.0
+    ]
+  }
+}

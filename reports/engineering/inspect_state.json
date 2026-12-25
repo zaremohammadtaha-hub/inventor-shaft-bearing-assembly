@@ -1,0 +1,1066 @@
+{
+ "parts": [
+  {
+   "part": "SBA-001_Base_Plate.ipt",
+   "partno": "SBA-001",
+   "desc": "Base Plate 220x160x12 - S235JR",
+   "material": "S235JR (EN 10025-2)",
+   "density": 7.850000000000004,
+   "mass_kg": 3.2104,
+   "vol_cm3": 408.97,
+   "range_mm": [
+    -110.0,
+    -80.0,
+    0.0,
+    110.0,
+    80.0,
+    12.0
+   ],
+   "n_features": 4,
+   "features": [
+    "Plate_220x160x12",
+    "Mounting_Holes_4xD11_M10",
+    "HoldDown_Holes_4xD9_M8",
+    "Pulley_Clearance_Notch_64x8_R8"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Plate_Outline",
+     51713
+    ],
+    [
+     "Mounting_Holes_Sketch",
+     51713
+    ],
+    [
+     "HoldDown_Holes_Sketch",
+     51713
+    ],
+    [
+     "Pulley_Clearance_Notch_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "Plate_Length",
+     "220 mm"
+    ],
+    [
+     "Plate_Width",
+     "160 mm"
+    ],
+    [
+     "Plate_Thickness",
+     "12 mm"
+    ],
+    [
+     "Bearing_Center_Distance",
+     "160 mm"
+    ],
+    [
+     "MountingHoleDia",
+     "11 mm"
+    ],
+    [
+     "HoldDownHoleDia",
+     "9 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-002_Shaft.ipt",
+   "partno": "SBA-002",
+   "desc": "Shaft D20 x 280, keyway 6x6x25, DIN 471 groove - C45E+QT",
+   "material": "C45E +QT (EN 10083-2)",
+   "density": 7.850000000000004,
+   "mass_kg": 0.6899,
+   "vol_cm3": 87.884,
+   "range_mm": [
+    -140.0,
+    -12.0,
+    -12.0,
+    140.0,
+    12.0,
+    12.0
+   ],
+   "n_features": 2,
+   "features": [
+    "Shaft_Revolve_Profile",
+    "Keyway_6N9_x_3.5_x_25_FormA"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Shaft_Profile_Revolve",
+     51713
+    ],
+    [
+     "Keyway_6x6x25_FormA_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "Shaft_Length",
+     "280 mm"
+    ],
+    [
+     "Shaft_Dia",
+     "20 mm"
+    ],
+    [
+     "Bearing_Center_Distance",
+     "160 mm"
+    ],
+    [
+     "Collar_Dia",
+     "24 mm"
+    ],
+    [
+     "Collar_Width",
+     "3.5 mm"
+    ],
+    [
+     "Keyway_Width",
+     "6 mm"
+    ],
+    [
+     "Keyway_Depth",
+     "3.5 mm"
+    ],
+    [
+     "Keyway_Length",
+     "25 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-003_Pulley.ipt",
+   "partno": "SBA-003",
+   "desc": "Pulley OD80 x 30, bore D20, keyway 6, single SPA groove - C45",
+   "material": "Steel, Carbon",
+   "density": 7.85,
+   "mass_kg": 0.9057,
+   "vol_cm3": 115.374,
+   "range_mm": [
+    -15.0,
+    -40.0,
+    -40.0,
+    15.0,
+    40.0,
+    40.0
+   ],
+   "n_features": 3,
+   "features": [
+    "Pulley_Revolve_SPA_Groove",
+    "Bore_D20H7",
+    "Keyway_Hub_6JS9_Depth2.8"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Pulley_Profile_Revolve",
+     51713
+    ],
+    [
+     "Bore_D20_Sketch",
+     51713
+    ],
+    [
+     "Keyway_Hub_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "Pulley_OD",
+     "80 mm"
+    ],
+    [
+     "Pulley_Width",
+     "30 mm"
+    ],
+    [
+     "Pulley_Bore",
+     "20 mm"
+    ],
+    [
+     "Keyway_Width",
+     "6 mm"
+    ],
+    [
+     "Keyway_Depth_hub",
+     "2.8 mm"
+    ],
+    [
+     "SPA_Angle",
+     "34 deg"
+    ],
+    [
+     "SPA_DatumWidth",
+     "11 mm"
+    ],
+    [
+     "SPA_GrooveDepth",
+     "13.8 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-004_Parallel_Key_6x6x25.ipt",
+   "partno": "SBA-004",
+   "desc": "Parallel key DIN 6885-1 Form A 6x6x25 - C45+C (purchased)",
+   "material": "Steel, Carbon",
+   "density": 7.85,
+   "mass_kg": 0.0067,
+   "vol_cm3": 0.854,
+   "range_mm": [
+    -12.5,
+    -3.0,
+    0.0,
+    12.5,
+    3.0,
+    6.0
+   ],
+   "n_features": 1,
+   "features": [
+    "Key_Body_6x6x25"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Key_FormA_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "Key_Width",
+     "6 mm"
+    ],
+    [
+     "Key_Height",
+     "6 mm"
+    ],
+    [
+     "Key_Length",
+     "25 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-005_Retaining_Ring_DIN471_20x1.2.ipt",
+   "partno": "SBA-005",
+   "desc": "External retaining ring DIN 471 20x1.2 (simplified envelope) - spring steel",
+   "material": "Steel",
+   "density": 7.85,
+   "mass_kg": 0.0059,
+   "vol_cm3": 0.749,
+   "range_mm": [
+    -0.6,
+    -17.0,
+    -17.0,
+    0.6,
+    17.0,
+    17.0
+   ],
+   "n_features": 1,
+   "features": [
+    "Ring_1.2_THK"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Ring_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "Ring_Thickness",
+     "1.2 mm"
+    ],
+    [
+     "Ring_OD",
+     "34 mm"
+    ],
+    [
+     "Ring_ID",
+     "19 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-006_Bearing_Unit_UCP204_Envelope.ipt",
+   "partno": "SBA-006",
+   "desc": "UCP204 pillow block - SIMPLIFIED ENVELOPE (purchased, not for manufacture) - cast iron",
+   "material": "Iron, Cast",
+   "density": 7.15,
+   "mass_kg": 1.064,
+   "vol_cm3": 148.808,
+   "range_mm": [
+    -19.0,
+    -63.5,
+    -33.3,
+    19.0,
+    63.5,
+    31.7
+   ],
+   "n_features": 4,
+   "features": [
+    "Foot_127x38x14",
+    "Housing_Barrel_D63.4_x38",
+    "Bore_D20",
+    "Mounting_Slots_2x_13x19"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Foot_Obround_127x38",
+     51713
+    ],
+    [
+     "Barrel_Sketch",
+     51713
+    ],
+    [
+     "Bore_Sketch",
+     51713
+    ],
+    [
+     "Mounting_Slots_Sketch",
+     51713
+    ]
+   ],
+   "params": [
+    [
+     "UCP_BaseLength",
+     "127 mm"
+    ],
+    [
+     "UCP_BaseWidth",
+     "38 mm"
+    ],
+    [
+     "UCP_CentreHeight",
+     "33.3 mm"
+    ],
+    [
+     "UCP_OverallHeight",
+     "65 mm"
+    ],
+    [
+     "UCP_BoltSpacing",
+     "95 mm"
+    ],
+    [
+     "UCP_Bore",
+     "20 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-007_Hex_Bolt_ISO4017_M10x45.ipt",
+   "partno": "SBA-007",
+   "desc": "Hex head bolt ISO 4017 M10x45 - class 8.8 zinc plated; cosmetic thread M10x1.5-6g (purchased)",
+   "material": "Steel, Galvanized",
+   "density": 7.85,
+   "mass_kg": 0.0384,
+   "vol_cm3": 4.885,
+   "range_mm": [
+    -9.24,
+    -8.0,
+    -6.4,
+    9.24,
+    8.0,
+    45.0
+   ],
+   "n_features": 7,
+   "features": [
+    "Extrusion1",
+    "Chamfer1",
+    "Extrusion2",
+    "Chamfer2",
+    "Thread1",
+    "Split1",
+    "Thread2"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Bolt_Head_HEX16",
+     51714
+    ],
+    [
+     "Bolt_Shank_D10",
+     51714
+    ]
+   ],
+   "params": [
+    [
+     "Bolt_Dia",
+     "10 mm"
+    ],
+    [
+     "Bolt_Length",
+     "45 mm"
+    ],
+    [
+     "Bolt_AF",
+     "16 mm"
+    ],
+    [
+     "Bolt_Head_K",
+     "6.4 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-008_Hex_Nut_ISO4032_M10.ipt",
+   "partno": "SBA-008",
+   "desc": "Hex nut ISO 4032 M10 - class 8 zinc plated; cosmetic thread M10x1.5-6H (purchased)",
+   "material": "Steel, Galvanized",
+   "density": 7.85,
+   "mass_kg": 0.009,
+   "vol_cm3": 1.149,
+   "range_mm": [
+    -9.24,
+    -8.0,
+    -0.0,
+    9.24,
+    8.0,
+    8.4
+   ],
+   "n_features": 5,
+   "features": [
+    "Extrusion1",
+    "Chamfer1",
+    "Extrusion2",
+    "Thread1",
+    "Thread_M10x1.5_6H_Cosmetic"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Nut_M10_hex",
+     51714
+    ],
+    [
+     "Nut_M10_bore",
+     51714
+    ]
+   ],
+   "params": [
+    [
+     "Nut_Bore",
+     "10 mm"
+    ],
+    [
+     "Nut_AF",
+     "16 mm"
+    ],
+    [
+     "Nut_Height",
+     "8.4 mm"
+    ]
+   ],
+   "dirty": false
+  },
+  {
+   "part": "SBA-009_Washer_ISO7089_10.ipt",
+   "partno": "SBA-009",
+   "desc": "Plain washer ISO 7089 - 10 - steel (purchased)",
+   "material": "Steel, Galvanized",
+   "density": 7.85,
+   "mass_kg": 0.0036,
+   "vol_cm3": 0.455,
+   "range_mm": [
+    -10.0,
+    -10.0,
+    0.0,
+    10.0,
+    10.0,
+    2.0
+   ],
+   "n_features": 2,
+   "features": [
+    "Extrusion1",
+    "Extrusion2"
+   ],
+   "bad_features": [],
+   "sketches": [
+    [
+     "Washer_10_od",
+     51714
+    ],
+    [
+     "Washer_10_id",
+     51714
+    ]
+   ],
+   "params": [
+    [
+     "Washer_OD",
+     "20 mm"
+    ],
+    [
+     "Washer_ID",
+     "10.5 mm"
+    ],
+    [
+     "Washer_T",
+     "2 mm"
+    ]
+   ],
+   "dirty": false
+  }
+ ],
+ "assembly": {
+  "occs": [
+   {
+    "name": "01_Base_Plate",
+    "ref": "SBA-001_Base_Plate.ipt",
+    "grounded": true,
+    "suppressed": false,
+    "origin_mm": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "name": "02a_Bearing_UCP204_A",
+    "ref": "SBA-006_Bearing_Unit_UCP204_Envelope.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     0.0,
+     45.3
+    ]
+   },
+   {
+    "name": "02b_Bearing_UCP204_B",
+    "ref": "SBA-006_Bearing_Unit_UCP204_Envelope.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     0.0,
+     45.3
+    ]
+   },
+   {
+    "name": "03_Shaft",
+    "ref": "SBA-002_Shaft.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     0.0,
+     0.0,
+     45.3
+    ]
+   },
+   {
+    "name": "04_Pulley_SPA",
+    "ref": "SBA-003_Pulley.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -119.0,
+     0.0,
+     45.3
+    ]
+   },
+   {
+    "name": "05_Parallel_Key",
+    "ref": "SBA-004_Parallel_Key_6x6x25.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -119.0,
+     0.0,
+     51.8
+    ]
+   },
+   {
+    "name": "06_Retaining_Ring",
+    "ref": "SBA-005_Retaining_Ring_DIN471_20x1.2.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -134.65,
+     0.0,
+     45.3
+    ]
+   },
+   {
+    "name": "07_Bolt_M10x45_1",
+    "ref": "SBA-007_Hex_Bolt_ISO4017_M10x45.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     -47.5,
+     0.0
+    ]
+   },
+   {
+    "name": "08_Washer_M10_1",
+    "ref": "SBA-009_Washer_ISO7089_10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     -47.5,
+     26.0
+    ]
+   },
+   {
+    "name": "09_Nut_M10_1",
+    "ref": "SBA-008_Hex_Nut_ISO4032_M10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     -47.5,
+     28.0
+    ]
+   },
+   {
+    "name": "07_Bolt_M10x45_2",
+    "ref": "SBA-007_Hex_Bolt_ISO4017_M10x45.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     47.5,
+     0.0
+    ]
+   },
+   {
+    "name": "08_Washer_M10_2",
+    "ref": "SBA-009_Washer_ISO7089_10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     47.5,
+     26.0
+    ]
+   },
+   {
+    "name": "09_Nut_M10_2",
+    "ref": "SBA-008_Hex_Nut_ISO4032_M10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     -80.0,
+     47.5,
+     28.0
+    ]
+   },
+   {
+    "name": "07_Bolt_M10x45_3",
+    "ref": "SBA-007_Hex_Bolt_ISO4017_M10x45.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     -47.5,
+     0.0
+    ]
+   },
+   {
+    "name": "08_Washer_M10_3",
+    "ref": "SBA-009_Washer_ISO7089_10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     -47.5,
+     26.0
+    ]
+   },
+   {
+    "name": "09_Nut_M10_3",
+    "ref": "SBA-008_Hex_Nut_ISO4032_M10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     -47.5,
+     28.0
+    ]
+   },
+   {
+    "name": "07_Bolt_M10x45_4",
+    "ref": "SBA-007_Hex_Bolt_ISO4017_M10x45.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     47.5,
+     0.0
+    ]
+   },
+   {
+    "name": "08_Washer_M10_4",
+    "ref": "SBA-009_Washer_ISO7089_10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     47.5,
+     26.0
+    ]
+   },
+   {
+    "name": "09_Nut_M10_4",
+    "ref": "SBA-008_Hex_Nut_ISO4032_M10.ipt",
+    "grounded": false,
+    "suppressed": false,
+    "origin_mm": [
+     80.0,
+     47.5,
+     28.0
+    ]
+   }
+  ],
+  "constraints": [
+   {
+    "name": "UCP_A_FootSeat_on_Plate_Z12",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "UCP_A_Centre_Y0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "UCP_A_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "UCP_B_FootSeat_on_Plate_Z12",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "UCP_B_Centre_Y0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "UCP_B_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "SHAFT_Coaxial_with_UCP_A_Bore",
+    "type": 100665856,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "SHAFT_Axial_Position_X0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "KEY_Seat_on_Shaft_Keyway_Floor",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "KEY_Centre_X-119",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "KEY_Centre_Y0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "PULLEY_Coaxial_with_Shaft",
+    "type": 100665856,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "PULLEY_Axial_Stop_on_Collar",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "PULLEY_Keyed_Angular_Orientation",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "RING_Coaxial_with_Shaft",
+    "type": 100665856,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "RING_Axial_in_Groove",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "RING_Angular_Lock",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_1_Head_Under_Plate_Z0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_1_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_1_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_1_Seat_on_Foot_Top_Z26",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_1_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_1_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_1_Seat_on_Washer_Z28",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_1_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_1_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_2_Head_Under_Plate_Z0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_2_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_2_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_2_Seat_on_Foot_Top_Z26",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_2_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_2_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_2_Seat_on_Washer_Z28",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_2_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_2_Position_X-80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_3_Head_Under_Plate_Z0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_3_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_3_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_3_Seat_on_Foot_Top_Z26",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_3_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_3_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_3_Seat_on_Washer_Z28",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_3_Position_Y-47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_3_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_4_Head_Under_Plate_Z0",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_4_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "BOLT_4_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_4_Seat_on_Foot_Top_Z26",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_4_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "WASHER_4_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_4_Seat_on_Washer_Z28",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_4_Position_Y+47.5",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   },
+   {
+    "name": "NUT_4_Position_X+80",
+    "type": 100666368,
+    "health": 11778,
+    "suppressed": false
+   }
+  ],
+  "bad_constraints": [],
+  "interference": [],
+  "bom": [],
+  "mass_kg": 7.1503,
+  "vol_cm3": 937.41
+ },
+ "presentations": []
+}

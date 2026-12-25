@@ -1,0 +1,10 @@
+PartNo,File,Description,Material,Qty,UnitMass_kg,TotalMass_kg
+SBA-001,SBA-001_Base_Plate.ipt,Base Plate 220x160x12 - S235JR,S235JR (EN 10025-2),1,3.2104,3.2104
+SBA-002,SBA-002_Shaft.ipt,"Shaft D20 x 280, keyway 6x6x25, DIN 471 groove - C45E+QT",C45E +QT (EN 10083-2),1,0.6899,0.6899
+SBA-003,SBA-003_Pulley.ipt,"Pulley OD80 x 30, bore D20, keyway 6, single SPA groove - C45","Steel, Carbon",1,0.9057,0.9057
+SBA-004,SBA-004_Parallel_Key_6x6x25.ipt,Parallel key DIN 6885-1 Form A 6x6x25 - C45+C (purchased),"Steel, Carbon",1,0.0067,0.0067
+SBA-005,SBA-005_Retaining_Ring_DIN471_20x1.2.ipt,External retaining ring DIN 471 20x1.2 (simplified envelope) - spring steel,Steel,1,0.0059,0.0059
+SBA-006,SBA-006_Bearing_Unit_UCP204_Envelope.ipt,"UCP204 pillow block - SIMPLIFIED ENVELOPE (purchased, not for manufacture) - cast iron","Iron, Cast",2,1.0640,2.1280
+SBA-007,SBA-007_Hex_Bolt_ISO4017_M10x45.ipt,Hex head bolt ISO 4017 M10x45 - class 8.8 zinc plated; cosmetic thread M10x1.5-6g (purchased),"Steel, Galvanized",4,0.0384,0.1536
+SBA-008,SBA-008_Hex_Nut_ISO4032_M10.ipt,Hex nut ISO 4032 M10 - class 8 zinc plated; cosmetic thread M10x1.5-6H (purchased),"Steel, Galvanized",4,0.0090,0.0360
+SBA-009,SBA-009_Washer_ISO7089_10.ipt,Plain washer ISO 7089 - 10 - steel (purchased),"Steel, Galvanized",4,0.0036,0.0144
